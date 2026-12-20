@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Original app icon: a speech bubble holding a capital alpha, with a sprouting leaf. Full bleed; the maskable
+       variant is made by scripts/make-icons.mjs. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6be0"/>
+      <stop offset="1" stop-color="#5b3fd6"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2fb46a"/>
+      <stop offset="1" stop-color="#9be15d"/>
+    </linearGradient>
+  </defs>
+  <rect id="bg" width="512" height="512" fill="url(#sky)"/>
+  <g id="art">
+    <path d="M150 128h212a46 46 0 0 1 46 46v128a46 46 0 0 1-46 46H280l-82 70v-70h-48a46 46 0 0 1-46-46V174a46 46 0 0 1 46-46z" fill="#fff8ec"/>
+    <path d="M190 322L256 168l66 154M212 276h88" fill="none" stroke="#3a3fc4" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M350 138c0-58 40-92 96-96 2 56-30 98-96 96z" fill="url(#leaf)"/>
+    <path d="M350 138c20-30 46-52 78-72" fill="none" stroke="#1f8a4c" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
