@@ -68,7 +68,7 @@ chart:
   kind: letter
   name: άλφα
   nameSpeak: άλφα
-  soundSpeak: "α, μα, τα"
+  soundSpeak: "μα"
   transliteration: a
   meaning: the letter alpha
   hint: a as in "father"
@@ -79,7 +79,7 @@ chart:
   kind: letter
   name: βήτα
   nameSpeak: βήτα
-  soundSpeak: "βα, βε, βο"
+  soundSpeak: "βα"
   transliteration: v
   meaning: the letter beta
   hint: v
@@ -90,7 +90,7 @@ chart:
   kind: letter
   name: γάμα
   nameSpeak: γάμα
-  soundSpeak: "γα, γο, γε, γι"
+  soundSpeak: "γα"
   transliteration: gh
   meaning: the letter gamma
   hint: soft throaty "gh" before a, o, u; "y" as in "yes" before e and i sounds
@@ -102,7 +102,7 @@ chart:
   kind: letter
   name: δέλτα
   nameSpeak: δέλτα
-  soundSpeak: "δα, δε, δο"
+  soundSpeak: "δα"
   transliteration: dh
   meaning: the letter delta
   hint: th as in "this"
@@ -114,7 +114,7 @@ chart:
   kind: letter
   name: έψιλον
   nameSpeak: έψιλον
-  soundSpeak: "ε, με, τε"
+  soundSpeak: "με"
   transliteration: e
   meaning: the letter epsilon
   hint: e as in "bed"
@@ -126,7 +126,7 @@ chart:
   kind: letter
   name: ζήτα
   nameSpeak: ζήτα
-  soundSpeak: "ζα, ζε, ζο"
+  soundSpeak: "ζα"
   transliteration: z
   meaning: the letter zeta
   hint: z
@@ -137,7 +137,7 @@ chart:
   kind: letter
   name: ήτα
   nameSpeak: ήτα
-  soundSpeak: "η, μη, τη"
+  soundSpeak: "μη"
   transliteration: i
   meaning: the letter eta
   hint: ee as in "see"
@@ -150,7 +150,7 @@ chart:
   kind: letter
   name: θήτα
   nameSpeak: θήτα
-  soundSpeak: "θα, θε, θο"
+  soundSpeak: "θα"
   transliteration: th
   meaning: the letter theta
   hint: th as in "think"
@@ -162,7 +162,7 @@ chart:
   kind: letter
   name: γιώτα
   nameSpeak: γιώτα
-  soundSpeak: "ι, μι, τι"
+  soundSpeak: "τι"
   transliteration: i
   meaning: the letter iota
   hint: ee as in "see"
@@ -174,7 +174,7 @@ chart:
   kind: letter
   name: κάπα
   nameSpeak: κάπα
-  soundSpeak: "κα, κε, κο"
+  soundSpeak: "κα"
   transliteration: k
   meaning: the letter kappa
   hint: k (no puff of air)
@@ -185,7 +185,7 @@ chart:
   kind: letter
   name: λάμδα
   nameSpeak: λάμδα
-  soundSpeak: "λα, λε, λο"
+  soundSpeak: "λα"
   transliteration: l
   meaning: the letter lambda
   hint: l
@@ -196,7 +196,7 @@ chart:
   kind: letter
   name: μι
   nameSpeak: μι
-  soundSpeak: "μα, με, μο"
+  soundSpeak: "μα"
   transliteration: m
   meaning: the letter mu
   hint: m
@@ -207,7 +207,7 @@ chart:
   kind: letter
   name: νι
   nameSpeak: νι
-  soundSpeak: "να, νε, νο"
+  soundSpeak: "να"
   transliteration: n
   meaning: the letter nu
   hint: n
@@ -219,7 +219,7 @@ chart:
   kind: letter
   name: ξι
   nameSpeak: ξι
-  soundSpeak: "ξα, ξε, ξο"
+  soundSpeak: "ξα"
   transliteration: ks
   meaning: the letter xi
   hint: ks as in "box"
@@ -231,7 +231,7 @@ chart:
   kind: letter
   name: όμικρον
   nameSpeak: όμικρον
-  soundSpeak: "ο, μο, το"
+  soundSpeak: "μο"
   transliteration: o
   meaning: the letter omicron
   hint: o as in "or" (short)
@@ -243,7 +243,7 @@ chart:
   kind: letter
   name: πι
   nameSpeak: πι
-  soundSpeak: "πα, πε, πο"
+  soundSpeak: "πα"
   transliteration: p
   meaning: the letter pi
   hint: p (no puff of air)
@@ -255,7 +255,7 @@ chart:
   kind: letter
   name: ρο
   nameSpeak: ρο
-  soundSpeak: "ρα, ρε, ρο"
+  soundSpeak: "ρα"
   transliteration: r
   meaning: the letter rho
   hint: tapped or lightly rolled r
@@ -267,7 +267,7 @@ chart:
   kind: letter
   name: σίγμα
   nameSpeak: σίγμα
-  soundSpeak: "σα, σε, σο"
+  soundSpeak: "σα"
   transliteration: s
   meaning: the letter sigma
   hint: s (z before β, γ, δ, μ, ν, ρ). ς is used at the end of a word
@@ -279,7 +279,7 @@ chart:
   kind: letter
   name: ταυ
   nameSpeak: ταυ
-  soundSpeak: "τα, τε, το"
+  soundSpeak: "τα"
   transliteration: t
   meaning: the letter tau
   hint: t (no puff of air)
@@ -291,7 +291,7 @@ chart:
   kind: letter
   name: ύψιλον
   nameSpeak: ύψιλον
-  soundSpeak: "υ, μυ, τυ"
+  soundSpeak: "μυ"
   transliteration: i
   meaning: the letter upsilon
   hint: ee as in "see"
@@ -304,7 +304,7 @@ chart:
   kind: letter
   name: φι
   nameSpeak: φι
-  soundSpeak: "φα, φε, φο"
+  soundSpeak: "φα"
   transliteration: f
   meaning: the letter phi
   hint: f
@@ -316,7 +316,7 @@ chart:
   kind: letter
   name: χι
   nameSpeak: χι
-  soundSpeak: "χα, χο, χε, χι"
+  soundSpeak: "χα"
   transliteration: ch
   meaning: the letter chi
   hint: ch as in Scottish "loch"; softer, like German "ich", before e and i sounds
@@ -328,7 +328,7 @@ chart:
   kind: letter
   name: ψι
   nameSpeak: ψι
-  soundSpeak: "ψα, ψε, ψο"
+  soundSpeak: "ψα"
   transliteration: ps
   meaning: the letter psi
   hint: ps as in "lips"
@@ -339,7 +339,7 @@ chart:
   kind: letter
   name: ωμέγα
   nameSpeak: ωμέγα
-  soundSpeak: "ω, μω, τω"
+  soundSpeak: "μω"
   transliteration: o
   meaning: the letter omega
   hint: o as in "or" (same as ο)
@@ -361,7 +361,7 @@ chart:
   kind: combination
   name: αι
   nameSpeak: και
-  soundSpeak: και
+  soundSpeak: μαι
   transliteration: e
   meaning: the pair αι
   hint: e as in "bed". Sounds exactly like ε
@@ -374,7 +374,7 @@ chart:
   kind: combination
   name: ει
   nameSpeak: είναι
-  soundSpeak: είναι
+  soundSpeak: τει
   transliteration: ee
   meaning: the pair ει
   hint: ee. Same as ι, η, υ
@@ -387,7 +387,7 @@ chart:
   kind: combination
   name: οι
   nameSpeak: οι
-  soundSpeak: οι
+  soundSpeak: τοι
   transliteration: ee
   meaning: the pair οι
   hint: ee. Same as ι, η, υ
@@ -400,7 +400,7 @@ chart:
   kind: combination
   name: ου
   nameSpeak: ουρανός
-  soundSpeak: ουρανός
+  soundSpeak: του
   transliteration: oo
   meaning: the pair ου
   hint: oo as in "food"
@@ -412,7 +412,7 @@ chart:
   kind: combination
   name: αυ
   nameSpeak: αυτό
-  soundSpeak: αυτό
+  soundSpeak: ταυ
   transliteration: av
   meaning: the pair αυ
   hint: av, or af before θ, κ, ξ, π, σ, τ, φ, χ, ψ. The sound changes with the next letter
@@ -424,7 +424,7 @@ chart:
   kind: combination
   name: ευ
   nameSpeak: ευχαριστώ
-  soundSpeak: ευχαριστώ
+  soundSpeak: τευ
   transliteration: ev
   meaning: the pair ευ
   hint: ev, or ef before the same letters. Same rule as αυ
@@ -436,7 +436,7 @@ chart:
   kind: combination
   name: μπ
   nameSpeak: μπανάνα
-  soundSpeak: μπανάνα
+  soundSpeak: μπα
   transliteration: b
   meaning: the pair μπ
   hint: b at the start of a word; mb or b inside
@@ -448,7 +448,7 @@ chart:
   kind: combination
   name: ντ
   nameSpeak: ντομάτα
-  soundSpeak: ντομάτα
+  soundSpeak: ντα
   transliteration: d
   meaning: the pair ντ
   hint: d at the start of a word; nd or d inside
@@ -460,7 +460,7 @@ chart:
   kind: combination
   name: γκ
   nameSpeak: γκρι
-  soundSpeak: γκρι
+  soundSpeak: γκα
   transliteration: g
   meaning: the pair γκ
   hint: g at the start of a word; ng or g inside
@@ -472,7 +472,7 @@ chart:
   kind: combination
   name: γγ
   nameSpeak: φεγγάρι
-  soundSpeak: φεγγάρι
+  soundSpeak: γγα
   transliteration: ng
   meaning: the pair γγ
   hint: ng as in "finger"
@@ -484,7 +484,7 @@ chart:
   kind: combination
   name: τσ
   nameSpeak: τσάι
-  soundSpeak: τσάι
+  soundSpeak: τσα
   transliteration: ts
   meaning: the pair τσ
   hint: ts as in "cats"
@@ -496,7 +496,7 @@ chart:
   kind: combination
   name: τζ
   nameSpeak: τζάκι
-  soundSpeak: τζάκι
+  soundSpeak: τζα
   transliteration: dz
   meaning: the pair τζ
   hint: dz as in "adze"
